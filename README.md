@@ -1,29 +1,60 @@
-# CarePoint Frontend — Phase 1
+# HealthCare Frontend
 
-This phase includes the production foundation, MUI theme, responsive navigation, footer, real doctor preview, Login, Register, JWT storage, auto-login, Axios interceptors, protected routes, role routes, and dashboard shell.
+Frontend application for the HealthCare System built with React, TypeScript, and Vite.
 
-## Backend contracts
+## Features
 
-- `POST /api/auth/login` with `{ email, password }`
-- `POST /api/auth/register` with `{ name, email, password }`
-- `GET /api/doctors`
+- Authentication (Login & Register)
+- JWT Authentication
+- Role Based Routing
+- Public Doctors List
+- Doctor Details
+- Available Doctor Slots
+- Book Appointment
+- Doctor Dashboard
+- Visit Management
+- Finance Dashboard
+- Responsive UI
 
-The registration form intentionally does not send a phone number because the backend RegisterDto does not accept it.
+## Tech Stack
 
-No fake statistics or testimonials are included.
+- React
+- TypeScript
+- Vite
+- React Router
+- Axios
+- Material UI
+- React Hook Form
+- React Query
+
+## Project Structure
+
+```
+src
+│
+├── api
+├── assets
+├── components
+├── features
+├── hooks
+├── layouts
+├── pages
+├── routes
+├── services
+├── types
+├── utils
+└── App.tsx
+```
+
+## Installation
+
+```bash
+npm install
+```
 
 ## Run
 
 ```bash
-npm install
-cp .env.example .env
-npm run dev
-```
-
-PowerShell:
-
-```powershell
-Copy-Item .env.example .env
 npm run dev
 ```
 
@@ -33,87 +64,27 @@ npm run dev
 npm run build
 ```
 
-## Phase 2 - Doctor discovery and availability
+## Environment Variables
 
-This version also implements:
+Create a `.env` file.
 
-- Debounced doctor-name search using `GET /api/doctors?search=`
-- Doctor details using `GET /api/doctors/:doctorId`
-- Public available appointments using `GET /api/doctors/:doctorId/available-slots?date=YYYY-MM-DD`
-- MUI date picker with past dates disabled
-- Start-time and end-time slot selection
-- Public-to-login redirect preparation for the booking phase
-
-## Phase 3 - Patient booking flow
-
-This version implements the complete patient booking flow:
-
-- `POST /api/bookings`
-- `GET /api/bookings/my`
-- `DELETE /api/bookings/:id`
-- Booking confirmation page
-- Patient appointment cards and status chips
-- Cancellation confirmation dialog
-- React Query cache invalidation for bookings and available slots
-- Automatic return to the selected appointment after patient login
-
-The frontend never sends `patientId`; the backend obtains the patient identity from the JWT token.
-
-## Phase 4 - Doctor dashboard and visit start
-
-This phase implements:
-
-- Authenticated doctor bookings through `GET /api/bookings/doctor/my`
-- Patient name and email inside doctor booking cards
-- Starting a visit through `POST /api/visits/start/:bookingId`
-- Doctor visits through `GET /api/visits/my`
-- Detection and display of the active `IN_PROGRESS` visit
-- Frontend prevention of starting a second visit while one is active
-- Doctor-only routes based on the authenticated JWT session
-
-The next phase will add medical notes, diagnosis, multiple treatments, automatic totals, and visit completion.
-
-## Phase 6 - Finance dashboard
-
-This phase implements the protected finance workflow:
-
-- `GET /api/finance/visits`
-- Search by visit ID, doctor name, and patient name
-- Finance summary cards for visits, treatments, and total amounts
-- Expandable visit details with appointment and clinical information
-- Treatment-level amounts and synchronized visit totals
-- FINANCE-only route protection
-
-## Final release
-
-The final release includes public doctor discovery, authentication and role-based authorization, patient bookings, doctor visits and treatments, and finance review.
-
-### Quick start
-
-```bash
-npm install
+```env
+VITE_API_URL=http://localhost:3000/api
 ```
 
-Copy the environment file:
+## Main Modules
 
-```powershell
-Copy-Item .env.example .env
-```
+- Authentication
+- Doctors
+- Booking
+- Visits
+- Treatments
+- Finance
 
-Start development:
+## Backend
 
-```bash
-npm run dev
-```
+The frontend communicates with the Node.js REST API using Axios.
 
-The default API URL is `http://localhost:3000/api`. Change `VITE_API_BASE_URL` in `.env` if the backend uses another port or host.
+## Developer
 
-### Production verification
-
-```bash
-npm run lint
-npm run build
-npm run preview
-```
-
-Route-level lazy loading and vendor chunk splitting are enabled to reduce the initial application bundle.
+Alyaa Shahin
