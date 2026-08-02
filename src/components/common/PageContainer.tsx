@@ -3,7 +3,7 @@ export function PageContainer(props: ContainerProps) {
   return (
     <Container
       maxWidth="xl"
-      sx={{ py: { xs: 4, md: 7 }, ...props.sx }}
+      sx={{ py: { xs: 2.5, md: 3.5 }, ...props.sx }}
       {...props}
     />
   );

@@ -6,3 +6,8 @@ export interface Doctor {
   imageUrl: string | null;
   experienceYears: number | null;
 }
+
+export interface AvailableSlot {
+  startTime: string;
+  endTime: string;
+}

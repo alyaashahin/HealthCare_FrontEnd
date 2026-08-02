@@ -8,10 +8,10 @@ export const theme = createTheme({
   },
   shape: { borderRadius: 16 },
   typography: {
-    fontFamily: "Poppins, sans-serif",
+    fontFamily: 'Inter, "Segoe UI", Arial, sans-serif',
     h1: { fontWeight: 800, letterSpacing: "-0.04em" },
     h2: { fontWeight: 700, letterSpacing: "-0.03em" },
-    h3: { fontWeight: 700 },
+    h3: { fontWeight: 750, letterSpacing: "-0.025em", lineHeight: 1.15 },
     h4: { fontWeight: 700 },
     button: { fontWeight: 600, textTransform: "none" },
   },
@@ -37,11 +37,11 @@ export const theme = createTheme({
       styleOverrides: {
         root: {
           border: `1px solid ${alpha("#4F46E5", 0.08)}`,
-          boxShadow: "0 14px 40px rgba(15,23,42,.07)",
+          boxShadow: "0 8px 26px rgba(15,23,42,.06)",
           transition: "transform .25s ease, box-shadow .25s ease",
           "&:hover": {
-            transform: "translateY(-4px)",
-            boxShadow: "0 20px 50px rgba(79,70,229,.12)",
+            transform: "translateY(-2px)",
+            boxShadow: "0 14px 34px rgba(15,23,42,.09)",
           },
         },
       },

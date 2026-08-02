@@ -16,20 +16,28 @@ export function SectionTitle({
         maxWidth: 720,
         mx: center ? "auto" : 0,
         textAlign: center ? "center" : "left",
-        mb: 4,
+        mb: 3,
       }}
     >
       {eyebrow && (
         <Typography
           color="primary"
-          fontWeight={700}
-          letterSpacing={1.5}
+          fontWeight={800}
+          letterSpacing={1.7}
           variant="overline"
         >
           {eyebrow}
         </Typography>
       )}
-      <Typography variant="h3" sx={{ fontSize: { xs: "2rem", md: "2.8rem" } }}>
+      <Typography
+        variant="h3"
+        sx={{
+          fontSize: { xs: "1.9rem", md: "2.4rem" },
+          lineHeight: 1.12,
+          letterSpacing: "-.035em",
+          maxWidth: 760,
+        }}
+      >
         {title}
       </Typography>
       {description && (
