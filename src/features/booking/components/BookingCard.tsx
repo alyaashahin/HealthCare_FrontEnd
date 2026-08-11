@@ -71,7 +71,7 @@ export function BookingCard({ booking, onCancel }: Props) {
             >
               <Box>
                 <Typography variant="h6" fontWeight={850}>
-                  {booking.doctor.name}
+                Dr.{booking.doctor.name}
                 </Typography>
                 <Typography color="text.secondary">{specialization}</Typography>
               </Box>

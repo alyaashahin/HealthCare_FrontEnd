@@ -56,7 +56,7 @@ export function TreatmentDialog({
             label="Amount"
             required
             type="number"
-            inputProps={{ min: 0.01, step: 0.01 }}
+            inputProps={{ min: 1, step: 1 }}
             value={amount}
             onChange={(e) => setAmount(e.target.value)}
           />

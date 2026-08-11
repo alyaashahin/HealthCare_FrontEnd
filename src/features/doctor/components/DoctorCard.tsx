@@ -44,7 +44,7 @@ export function DoctorCard({ doctor }: { doctor: Doctor }) {
           <DoctorMark src={doctor.imageUrl} name={doctor.name} />
           <Box minWidth={0}>
             <Typography variant="h6" fontWeight={850} noWrap>
-              {doctor.name}
+            Dr.{doctor.name}
             </Typography>
             <Chip
               size="small"

@@ -207,14 +207,21 @@ export function ActiveVisitPage() {
         open={Boolean(deleting)}
         title="Delete treatment?"
         description="The visit total will be recalculated automatically."
+        cancelText="Keep treatment"
+        confirmText="Delete treatment"
+        loadingText="Deleting..."
         loading={deleteMutation.isPending}
         onClose={() => setDeleting(null)}
         onConfirm={() => void removeTreatment()}
       />
+
       <ConfirmDialog
         open={completeOpen}
         title="Complete this visit?"
         description="The booking status will change to COMPLETED and the clinical visit will be closed."
+        cancelText="Keep visit"
+        confirmText="Complete visit"
+        loadingText="Completing..."
         loading={completeMutation.isPending}
         onClose={() => setCompleteOpen(false)}
         onConfirm={() => void finishVisit()}

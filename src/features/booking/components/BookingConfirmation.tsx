@@ -35,7 +35,7 @@ export function BookingConfirmation({
           <Stack direction="row" spacing={2} alignItems="center">
             <Avatar
               src={doctor.imageUrl || undefined}
-              alt={doctor.name}
+              alt={`Dr. ${doctor.name}`}
               sx={{
                 width: 76,
                 height: 76,

@@ -8,7 +8,7 @@ export function DoctorProfile({ doctor }: { doctor: Doctor }) {
     <Stack spacing={3} alignItems={{ xs: "center", md: "flex-start" }}>
       <Avatar
         src={doctor.imageUrl || undefined}
-        alt={doctor.name}
+        alt={`Dr. ${doctor.name}`}
         sx={{
           width: 150,
           height: 150,

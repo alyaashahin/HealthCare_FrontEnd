@@ -3,7 +3,6 @@ import {
   Button,
   Card,
   CardContent,
-  Chip,
   Stack,
   Typography,
 } from "@mui/material";
@@ -92,11 +91,6 @@ export function Home() {
             }}
           >
             <Stack spacing={3}>
-              <Chip
-                label="Premium digital healthcare"
-                color="primary"
-                sx={{ alignSelf: "flex-start" }}
-              />
               <Typography
                 variant="h1"
                 sx={{
